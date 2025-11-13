@@ -1,0 +1,1 @@
+/usr/bin/cc -Wl,--dependency-file=CMakeFiles/bataille_navale.dir/link.d CMakeFiles/bataille_navale.dir/src/main.c.o CMakeFiles/bataille_navale.dir/src/plateau.c.o CMakeFiles/bataille_navale.dir/src/bateau.c.o CMakeFiles/bataille_navale.dir/src/jeu.c.o -o bataille_navale

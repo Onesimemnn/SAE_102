@@ -1,0 +1,5 @@
+/home/darkshadow/Documents/SAE/build/CMakeFiles/bataille_navale.dir
+/home/darkshadow/Documents/SAE/build/CMakeFiles/serveur.dir
+/home/darkshadow/Documents/SAE/build/CMakeFiles/client.dir
+/home/darkshadow/Documents/SAE/build/CMakeFiles/edit_cache.dir
+/home/darkshadow/Documents/SAE/build/CMakeFiles/rebuild_cache.dir
